@@ -1,5 +1,7 @@
 # Electronic Strandbeest
 
+[[https://github.com/loreman/Strandbeest/raw/master/wiki/frontal.png]]
+
 ## Repositorio
 
 [Github repo](https://github.com/loreman/Strandbeest)
@@ -14,7 +16,10 @@ Esto es tan sólo una guía un poco por encima de cómo hacerlo, pero cada perso
 
 ### Para el robot:
 
-* Un mini strandbeest. Se supone que puede valer cualquiera, pero yo usé [éste](https://es.aliexpress.com/item/DIY-Puzzle-Wind-Powered-Walker-Walking-Strandbeest-Assembly-Powerful-model-Toy-Children-Gift-Drop-Shipping/32686339949.html).
+* Un Mini Strandbeest. Se supone que puede valer cualquiera, pero yo usé [éste](https://es.aliexpress.com/item/DIY-Puzzle-Wind-Powered-Walker-Walking-Strandbeest-Assembly-Powerful-model-Toy-Children-Gift-Drop-Shipping/32686339949.html).
+
+[[https://github.com/loreman/Strandbeest/raw/master/wiki/minisb.jpg]]
+
 * Una placa PCB perforada para prototipos (de unos 9x8 cm).
 * Un arduino nano o similar.
 * Un módulo transceptor de radiofrecuencia NRF24L01.
@@ -46,22 +51,63 @@ Esto es tan sólo una guía un poco por encima de cómo hacerlo, pero cada perso
 
 ## Electrónica
 
+En [este proyecto de EasyEDA](https://easyeda.com/rlopez/Strandbeest-ebc7ea9f7ea44ffea3dacf2244b65a9c) están los dos esquemas: el del robot (sb001) y el del controlador (cont001).
+
 ## Montaje
 
 Los pasos para tener el soporte son los siguientes:
 
 ### Paso 1: 
 
+[[https://github.com/loreman/Strandbeest/raw/master/wiki/paso1_1.jpg|width=400px]]
+
+Montar el Mini Strandbeest siguiendo las instrucciones. Cuando estés como en la foto, no sigas más. El resto de piezas nos sobran, jajaja. Con un alambre de 0,8 mm me fabriqué la barra superior, puesto que sólo trae dos. Creo que le da más fuerza a la estructura. No te preocupes al ver que las dos barras metálicas originales, la de abajo se quedan cortas. Es normal, vamos a hacer el mecanismo más ancho de lo que pensó el fabricante, pero funcionará. Tan sólo intenta dejarlas lo más centradas posible.
+
+[[https://github.com/loreman/Strandbeest/raw/master/wiki/paso1_2.jpg|width=400px]]
+
 ### Paso 2: 
+
+Imprime el portabaterías, en la versión de 4 unidades, y fíjalo como en la foto (ignora los motores por el momento). Yo usé tres bridas empalmadas en ambos anclajes. También son fundamentales los cuatro puntos de silicona caliente de las esquinas, además de pegar el portabaterías bloquean las barras metálicas para que no se muevan descuadrando la estructura. Separa las patas lo necesario para hacer el hueco, y no olvides cablear y probar el portabaterías antes de nada. Deben ir en serie. En la página de Thingiverse del proyecto (ver enlaces) se puede ver más información.
+
+[[https://github.com/loreman/Strandbeest/raw/master/wiki/paso2.jpg|width=400px]]
 
 ### Paso 3: 
 
+Ahora vamos a convertir los dos microservos en dos motorcitos de continua normales y corrientes. Mantenemos la caja reductora, pero eliminamos el tope físico y el circuito de control. Hay una explicación muy buena en [este video](https://www.youtube.com/watch?v=wXqn1ATzSwY).
+
+[[https://github.com/loreman/Strandbeest/raw/master/wiki/paso3.jpg|width=400px]]
+
+### Paso 4:
+
+Fija los motores con la silicona caliente. Hay que ir despacio, con paciencia, para que queden lo más cuadrados posible. Es muy importante que estén lo mejor alineados que seas capaz de dejarlos respecto a los ejes de los laterales. Una vez pegados y más o menos fría la silicona, es momento de unir los ejes. Debe entrar silicona en todos los huecos para que la rotación sea limpia. Cuidado con pasarte de material, que podría entrar silicona dentro del motor y lo dejas inútil.
+
+### Paso 5:
+
+[[https://github.com/loreman/Strandbeest/raw/master/wiki/paso5_1.jpg|width=400px]]
+
+Monta la PCB siguiendo el esquema. Dejo imágenes orientativas de la mía, pero seguro que tú la haces mejor. No he sido muy exigente con la optimización de las pistas :P 
+
+[[https://github.com/loreman/Strandbeest/raw/master/wiki/paso5_2.jpg|width=400px]]
+
+### Paso 6:
+
+Carga el software en los dos arduinos. Lo puedes encontrar en el [repositorio](https://github.com/loreman/Strandbeest): el del robot (sb001) y el del controlador (cont001). Lee el README.md por si necesitas calibrar o buscar la librería del módulo de radiofrecuencia.
+
+### Paso 7:
+
+Coloca la PCB sobre los motores (ya haremos algo más serio para fijarla), conecta los cables, y a jugar :)
+
+### Para el controlador:
+
+Montar el circuito del esquema en la breadboard. No hay más. Dejo imagen de cómo me queda a mí, como ejemplo. En la foto se ve que llevo alimentación y tierra a la parte inferior de la breadboard, pero es porque uso ese circuito también para otras cosas. Se puede ignorar, en el esquema está tal cual se precisa.
+
+[[https://github.com/loreman/Strandbeest/raw/master/wiki/controlador.jpg]]
 
 ## Vídeo
 
 Puede verse al robot en movimiento en este **vídeo de Instagram** que me grabaron cuando lo llevé de visita a la oficina.
 
-[![Click to see the Instagram video](https://scontent-mad1-1.cdninstagram.com/t51.2885-15/e15/21568705_131963320763946_2362584419161604096_n.jpg)](https://www.instagram.com/p/BY9BHmCFaCG/)
+[![Click to see the Instagram video](https://github.com/loreman/Strandbeest/raw/master/wiki/playInstagram.png)](https://www.instagram.com/p/BY9BHmCFaCG/)
 
 ## Créditos
 * Heinz Spiess, autor de [Flexing battery holders with integrated spring](https://www.thingiverse.com/thing:456900).
@@ -80,6 +126,7 @@ Puede verse al robot en movimiento en este **vídeo de Instagram** que me grabar
 
 ## Enlaces
 * [Flexing battery holders with integrated spring](https://www.thingiverse.com/thing:456900)
+* [Mi proyecto de EasyEDA](https://easyeda.com/rlopez/Strandbeest-ebc7ea9f7ea44ffea3dacf2244b65a9c)
 
 ## Noticias
 * **24/09/2017**: Publicado el soporte en esta wiki
