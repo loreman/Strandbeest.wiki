@@ -61,7 +61,7 @@ Los pasos a seguir son los siguientes:
 
 [[https://github.com/loreman/Strandbeest/raw/master/wiki/paso1_1.jpg|width=400px]]
 
-Montar el Mini Strandbeest siguiendo las instrucciones. Cuando estés como en la foto, no sigas más. El resto de piezas nos sobran, jajaja. Con un alambre de 0,8 mm me fabriqué la barra superior, puesto que sólo trae dos. Creo que le da más fuerza a la estructura. No te preocupes al ver que las dos barras metálicas originales, la de abajo se quedan cortas. Es normal, vamos a hacer el mecanismo más ancho de lo que pensó el fabricante, pero funcionará. Tan sólo intenta dejarlas lo más centradas posible.
+Montar el Mini Strandbeest siguiendo las instrucciones. Cuando estés como en la foto, no sigas más. El resto de piezas nos sobran, jajaja. Con un alambre de 0,8 mm me fabriqué la barra superior, puesto que sólo trae dos. Creo que le da más fuerza a la estructura. No te preocupes al ver que las dos barras metálicas originales, la de abajo, se quedan cortas. Es normal, vamos a hacer el mecanismo más ancho de lo que pensó el fabricante, pero funcionará. Tan sólo intenta dejarlas lo más centradas posible.
 
 [[https://github.com/loreman/Strandbeest/raw/master/wiki/paso1_2.jpg|width=400px]]
 
