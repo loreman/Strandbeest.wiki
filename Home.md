@@ -27,7 +27,7 @@ Esto es tan sólo una guía un poco por encima de cómo hacerlo, pero cada perso
 * Dos microservos tipo SG-90, que vamos a hackear para conseguir rotación contínua.
 * Un buzzer de 5v (opcional).
 * Un led rojo y su resistencia asociada de 180 ohmios (opcionales).
-* Cuatro baterías Li-ion de 3,7V nominales. En realidad bastaría con 3 y se generaría menos calor. Es una mejora necesaria, pero habría que rehacer el portabaterías porque perderíamos base para instalar los motores. También nos obligaría a hacer algún ajuste en el circuito de alimentación.
+* Cuatro baterías Li-ion de 3,7v nominales. En realidad bastaría con 3 y se generaría menos calor. Es una mejora necesaria, pero habría que rehacer el portabaterías porque perderíamos base para instalar los motores. También nos obligaría a hacer algún ajuste en el circuito de alimentación.
 * Un portabaterías impreso en 3D (ver más abajo en enlaces).
 * Un regulador LM317.
 * Un regulador 7805.
@@ -55,7 +55,7 @@ En [este proyecto de EasyEDA](https://easyeda.com/rlopez/Strandbeest-ebc7ea9f7ea
 
 ## Montaje
 
-Los pasos para tener el soporte son los siguientes:
+Los pasos a seguir son los siguientes:
 
 ### Paso 1: 
 
