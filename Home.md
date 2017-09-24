@@ -91,7 +91,7 @@ Monta la PCB siguiendo el esquema. Dejo imágenes orientativas de la mía, pero 
 
 ### Paso 6:
 
-Carga el software en los dos arduinos. Lo puedes encontrar en el [repositorio](https://github.com/loreman/Strandbeest): el del robot (sb001) y el del controlador (cont001). Lee el README.md por si necesitas calibrar o buscar la librería del módulo de radiofrecuencia.
+Carga el software en los dos arduinos. Lo puedes encontrar en el [repositorio](https://github.com/loreman/Strandbeest): el del robot (sb001) y el del controlador (cont001). Lee el README.md por si necesitas calibrar.
 
 ### Paso 7:
 
