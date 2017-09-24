@@ -67,7 +67,7 @@ Montar el Mini Strandbeest siguiendo las instrucciones. Cuando estés como en la
 
 ### Paso 2: 
 
-Imprime el portabaterías, en la versión de 4 unidades, y fíjalo como en la foto (ignora los motores por el momento). Yo usé tres bridas empalmadas en ambos anclajes. También son fundamentales los cuatro puntos de silicona caliente de las esquinas, además de pegar el portabaterías bloquean las barras metálicas para que no se muevan descuadrando la estructura. Separa las patas lo necesario para hacer el hueco, y no olvides cablear y probar el portabaterías antes de nada. Deben ir en serie. En la página de Thingiverse del proyecto (ver enlaces) se puede ver más información.
+Imprime el portabaterías, en la versión de 4 unidades, y fíjalo como en la foto (ignora los motores por el momento). Yo usé tres bridas empalmadas en ambos anclajes. También son fundamentales los cuatro puntos de silicona caliente de las esquinas: además de pegar el portabaterías, bloquean las barras metálicas para que no se muevan descuadrando la estructura. Separa las patas lo necesario para hacer el hueco, y no olvides cablear y probar el portabaterías antes de nada. Deben ir en serie. En la página de Thingiverse del proyecto (ver enlaces) se puede ver más información.
 
 [[https://github.com/loreman/Strandbeest/raw/master/wiki/paso2.jpg|width=400px]]
 
