@@ -85,7 +85,7 @@ Fija los motores con la silicona caliente. Hay que ir despacio, con paciencia, p
 
 [[https://github.com/loreman/Strandbeest/raw/master/wiki/paso5_1.jpg|width=400px]]
 
-Monta la PCB siguiendo el esquema. Dejo imágenes orientativas de la mía, pero seguro que tú la haces mejor. No he sido muy exigente con la optimización de las pistas :P 
+Monta la PCB siguiendo el esquema. He tenido que poner un disipador al lm317 mientras soluciono lo de usar menos voltaje de entrara. Se calienta demasiado al aire. Dejo imágenes orientativas de la mía, pero seguro que tú la haces mejor. No he sido muy exigente con la optimización de las pistas :P
 
 [[https://github.com/loreman/Strandbeest/raw/master/wiki/paso5_2.jpg|width=400px]]
 
