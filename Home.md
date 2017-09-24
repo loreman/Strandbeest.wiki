@@ -129,5 +129,5 @@ Puede verse al robot en movimiento en este **vídeo de Instagram** que me grabar
 * [Mi proyecto de EasyEDA](https://easyeda.com/rlopez/Strandbeest-ebc7ea9f7ea44ffea3dacf2244b65a9c)
 
 ## Noticias
-* **24/09/2017**: Publicado el soporte en esta wiki
+* **24/09/2017**: Publicado el electronic strandbeest en esta wiki
 
